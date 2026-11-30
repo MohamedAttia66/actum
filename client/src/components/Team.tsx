@@ -16,27 +16,6 @@ const teamMembers = [
     linkedin: "https://www.linkedin.com/in/sergey-shlykov",
   },
   {
-    name: "Ilya Korolev",
-    role: "CTO",
-    description: "Architect of high-load AI platforms, chatbots, and marketplaces at Graphlogic.",
-    photo: `${import.meta.env.BASE_URL}team-korolev.jpg`,
-    linkedin: "https://www.linkedin.com/in/%D0%B8%D0%BB%D1%8C%D1%8F-%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2-295ba85a/",
-  },
-  {
-    name: "Alexander Menshikov",
-    role: "Product Owner",
-    description: "Leads product strategy and development of conversational AI solutions.",
-    photo: `${import.meta.env.BASE_URL}team-menschikov.jpg`,
-    linkedin: "https://www.linkedin.com/in/menschikov/",
-  },
-  {
-    name: "Maksim Glazkov",
-    role: "Head of Voice AI",
-    description: "ML engineer & data scientist. Expert in ASR, TTS, voice cloning, and speech analytics.",
-    photo: `${import.meta.env.BASE_URL}team-maksim.jpg`,
-    linkedin: "https://www.linkedin.com/in/maksim-glazkov-b9224077/",
-  },
-  {
     name: "Alexey Kim",
     role: "Head of ML",
     description: "ML researcher specializing in NLP, LLMs, and production-grade conversational AI systems.",
@@ -44,11 +23,11 @@ const teamMembers = [
     linkedin: "https://www.linkedin.com/in/ameyuuno/",
   },
   {
-    name: "Danil Troshnev",
-    role: "Head of Engineering",
-    description: "Full-stack engineer with 10+ years experience. Leads platform development and system reliability.",
-    photo: `${import.meta.env.BASE_URL}team-danil.jpg`,
-    linkedin: "https://www.linkedin.com/in/danil-troshnev/",
+    name: "Mohamed Attia",
+    role: "Solution Engineer",
+    description: "Leads client delivery across Saudi Arabia and the UAE. Specialist in Arabic NLP and conversational AI.",
+    photo: `${import.meta.env.BASE_URL}team-mohamed.jpg`,
+    linkedin: "https://www.linkedin.com/in/mohamed-atiea6/",
   },
 ];
 
