@@ -10,7 +10,7 @@ export default function Footer() {
           {/* Logo */}
           <div className="flex items-center gap-4">
             <img
-              src="/logo-actum-white.svg"
+              src={`${import.meta.env.BASE_URL}logo-actum-white.svg`}
               alt="Actum"
               className="h-6 w-auto opacity-60"
             />

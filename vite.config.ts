@@ -156,7 +156,8 @@ export default defineConfig(({ command }) => ({
     command === "serve"
       ? [react(), tailwindcss(), jsxLocPlugin(), vitePluginManusRuntime(), vitePluginManusDebugCollector()]
       : [react(), tailwindcss()],
-  base: "/",
+  // "/" on a custom domain, "/actum/" on the github.io link (set by the deploy workflow)
+  base: process.env.BASE_PATH || "/",
   resolve: {
     alias: {
       "@": path.resolve(import.meta.dirname, "client", "src"),

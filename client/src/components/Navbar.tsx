@@ -55,7 +55,7 @@ export default function Navbar() {
             className="flex items-center group"
           >
             <img
-              src="/logo-actum-white.svg"
+              src={`${import.meta.env.BASE_URL}logo-actum-white.svg`}
               alt="Actum"
               className="h-[42px] sm:h-[48px] w-auto -mx-[20px] opacity-90 group-hover:opacity-100 transition-opacity duration-200"
             />

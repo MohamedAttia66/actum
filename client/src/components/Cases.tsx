@@ -19,15 +19,15 @@ import {
   X,
 } from "lucide-react";
 
-const IMG_SPEECH = "/what-we-build/speech.png";
-const IMG_EMPATHIC = "/what-we-build/empathic.png";
-const IMG_VOICE_COPILOT = "/what-we-build/voice.png";
-const IMG_TESAI = "/what-we-build/tesai.png";
-const IMG_CONVERSATIONAL = "/what-we-build/conversational.png";
-const IMG_AVATAR = "/what-we-build/avatars.png";
-const IMG_ENTERPRISE = "/what-we-build/enterprise.png";
-const IMG_1MED_TV = "/what-we-build/1med-tv.png";
-const IMG_METRO_RECRUITMENT = "/what-we-build/metro-recruitment.png";
+const IMG_SPEECH = `${import.meta.env.BASE_URL}what-we-build/speech.png`;
+const IMG_EMPATHIC = `${import.meta.env.BASE_URL}what-we-build/empathic.png`;
+const IMG_VOICE_COPILOT = `${import.meta.env.BASE_URL}what-we-build/voice.png`;
+const IMG_TESAI = `${import.meta.env.BASE_URL}what-we-build/tesai.png`;
+const IMG_CONVERSATIONAL = `${import.meta.env.BASE_URL}what-we-build/conversational.png`;
+const IMG_AVATAR = `${import.meta.env.BASE_URL}what-we-build/avatars.png`;
+const IMG_ENTERPRISE = `${import.meta.env.BASE_URL}what-we-build/enterprise.png`;
+const IMG_1MED_TV = `${import.meta.env.BASE_URL}what-we-build/1med-tv.png`;
+const IMG_METRO_RECRUITMENT = `${import.meta.env.BASE_URL}what-we-build/metro-recruitment.png`;
 
 interface CaseStudy {
   id: string;
